@@ -57,3 +57,6 @@ tapestry-cli.xml
 # Web Resources
 node_modules/
 bower_components/
+
+# Local Maven repository used by settings.xml
+.mvn-repo/
